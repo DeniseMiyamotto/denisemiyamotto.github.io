@@ -23,6 +23,14 @@ body {
   object-position: center bottom;
 }
 
+/* casas clicáveis: a imagem ocupa o link inteiro */
+a.casa img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
 /* caixinha 1: x 1210–1575, y 790–1170 */
 .casa1 { left: 60.5%; top: 55.9%; width: 18.25%; height: 26.9%; }
 
